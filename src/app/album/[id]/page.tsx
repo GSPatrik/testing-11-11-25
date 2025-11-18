@@ -42,7 +42,7 @@ export default function AlbumDetail({ params }: { params: Promise<{ id: string }
                                 <th>Duration</th>
                             </tr>
                         </thead>
-                        <tbody>
+                        <tbody data-cy="song-list">
                             {songs?.map((song, i) => (
                                 <tr key={song.id}>
                                     <td>{i + 1}</td>

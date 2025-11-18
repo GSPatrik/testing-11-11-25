@@ -15,7 +15,7 @@ export default function Home() {
                 <p className="text-4xl font-bold">Spotify</p>
                 {isLoading && <p>Loading...</p>}
 
-                <div className="grid grid-cols-2 gap-4">
+                <div className="grid grid-cols-2 gap-4" data-cy="album-card">
                     {albums?.map((album) => (
                         <div key={album.id} className="card w-64 bg-base-100 shadow-sm">
                             <div className="card-body">
@@ -34,6 +34,7 @@ export default function Home() {
                                     <Link
                                         className="btn btn-primary btn-block"
                                         href={`/album/${album.id}`}
+                                        data-cy="detail-button"
                                     >
                                         Detail
                                     </Link>
